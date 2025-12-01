@@ -1,0 +1,241 @@
+/* ---------- TABLE MAIN CONTAINER ---------- */
+.table-container {
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+/* ---------- TABLE DESIGN ---------- */
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(3, 3, 3, 0.89);
+}
+
+/* ---------- TABLE HEAD ---------- */
+.cart-table thead {
+  background: #67abeeec;
+  color: "black";
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ---------- HEAD & CELL PADDING ---------- */
+.cart-table th,
+.cart-table td {
+  padding: 14px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* ---------- ZEBRA EFFECT ---------- */
+.cart-table tr:nth-child(even) {
+  background: #f4f4f4;
+}
+
+/* ---------- HOVER EFFECT ---------- */
+.cart-table tr:hover {
+  background: #f5e5f2;
+  transition: 0.3s;
+}
+
+/* ---------- IMAGE STYLE ---------- */
+.cart-table img {
+  border-radius: 6px;
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* ---------- ACTION BUTTONS ---------- */
+.view-btn {
+  background: #0164ff;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.view-btn:hover {
+  background: #0047c4;
+  transition: 0.3s;
+}
+
+/* Flex alignment inside Actions column */
+/* .action-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+ /* Top bar layout */
+.top-bar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin: 15px 0;
+}
+
+/* Search input */
+.search-box {
+  width: 600px;
+  height: 38px;
+  padding: 8px 12px;
+  border: 1px solid #c8c8c8;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.search-box:focus {
+  border-color: #4a8fff;
+  box-shadow: 0 0 6px rgba(74, 143, 255, 0.4);
+}
+
+/* Buttons */
+.btn {
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.3s;
+  outline: none;
+}
+
+/* Table / Card switch buttons */
+.switch-btn {
+  background: #4a8fff;
+  color: white;
+}
+
+.switch-btn:hover {
+  background: #2c6fde;
+  transform: scale(1.05);
+}
+
+.switch-btn:active {
+  transform: scale(0.97);
+}
+/* Card container layout */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 34px;
+  margin-top: 30px;
+  justify-content: center;
+}
+
+/* Card box style */
+.product-card {
+  width: 200px;      /* smaller width */
+  padding: 10px;     /* smaller padding */
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover animation */
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(2, 2, 2, 0.18);
+}
+
+/* Card image */
+.card-img {
+  width: 100%;
+  height: 50px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+/* Title */
+.card-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* Text lines */
+.card-text {
+  font-size: 15px;
+  margin: 4px 0;
+}
+/* Drawer design */
+.custom-drawer .ant-drawer-body {
+  padding: 25px;
+  background: #f7f9fc;
+}
+
+/* Card-like content inside drawer */
+.drawer-content {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 16px;
+}
+
+/* Product image */
+.drawer-img {
+  width: 230px;
+  height: 230px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin: auto;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  margin-bottom: 12px;
+}
+
+/* Footer button container */
+.drawer-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 5px;
+}
+
+/* Edit Button */
+.edit-btn {
+  background: #3b82f6;
+  border: none;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Delete Button */
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  padding: 8px 16px;
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+
